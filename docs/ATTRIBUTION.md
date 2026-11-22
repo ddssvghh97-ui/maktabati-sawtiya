@@ -4,6 +4,48 @@ Sounds marked **CC BY** require crediting the author when used in a published vi
 
 | Title | Author | License | Source |
 |---|---|---|---|
+| Mechanical1 | BMacZero | CC0 1.0 | https://freesound.org/people/BMacZero/sounds/94120/ |
+| Light On - Bright & Uplifting Tropical House Beat Loop | ExvéntrY | CC BY | https://freesound.org/people/Exv%C3%A9ntrY/sounds/880969/ |
+| Summer Moments - Feel-Good Tropical House Commercial Beat Loop | ExvéntrY | CC BY | https://freesound.org/people/Exv%C3%A9ntrY/sounds/880962/ |
+| Roand - Uplifting Tropical House Travel Beat Loop | ExvéntrY | CC BY | https://freesound.org/people/Exv%C3%A9ntrY/sounds/880959/ |
+| Survive - Uplifting Tropical House Commercial Beat Loop | ExvéntrY | CC BY | https://freesound.org/people/Exv%C3%A9ntrY/sounds/880955/ |
+| Giggling | mrbriandesign | CC0 1.0 | https://freesound.org/people/mrbriandesign/sounds/86991/ |
+| Cyberpunk Glitch Hologram Transition Whoosh | brktkrgll | CC0 1.0 | https://freesound.org/people/brktkrgll/sounds/856168/ |
+| Broomstick whoosh 3 - Quiet - OKM1 | Sadiquecat | CC0 1.0 | https://freesound.org/people/Sadiquecat/sounds/816262/ |
+| Broomstick whoosh 2 - Soft low OKM1 | Sadiquecat | CC0 1.0 | https://freesound.org/people/Sadiquecat/sounds/816261/ |
+| Old-fashioned cash register | mokasza | CC BY | https://freesound.org/people/mokasza/sounds/810738/ |
+| Awesome Swish | mokasza | CC BY | https://freesound.org/people/mokasza/sounds/810321/ |
+| Cash Register Purchase | mokasza | CC BY | https://freesound.org/people/mokasza/sounds/810182/ |
+| slide_whistle_up_01 | joedeshon | CC BY | https://freesound.org/people/joedeshon/sounds/79677/ |
+| slide_whistle_down_01 | joedeshon | CC BY | https://freesound.org/people/joedeshon/sounds/79671/ |
+| swoosh_v2 | migoreng1 | CC0 1.0 | https://freesound.org/people/migoreng1/sounds/786514/ |
+| Keyboard Click | jvelezjr | CC0 1.0 | https://freesound.org/people/jvelezjr/sounds/712611/ |
+| Swipe | LilMati | CC0 1.0 | https://freesound.org/people/LilMati/sounds/702773/ |
+| Man Gasping | ranman22 | CC0 1.0 | https://freesound.org/people/ranman22/sounds/677888/ |
+| Keyboard, computer, mechanical, typing, press, button, click, tap, Three key pre | MattRuthSound | CC BY | https://freesound.org/people/MattRuthSound/sounds/561678/ |
+| Keyboard, computer, mechanical, typing, press, button, click, tap, Three key pre | MattRuthSound | CC BY | https://freesound.org/people/MattRuthSound/sounds/561677/ |
+| Keyboard, computer, mechanical, typing, individual keys, press, button, click, t | MattRuthSound | CC BY | https://freesound.org/people/MattRuthSound/sounds/561671/ |
+| Mysterious Background Music Orchestra | Migfus20 | CC BY | https://freesound.org/people/Migfus20/sounds/560444/ |
+| Corporate Logo Intro 1 | original_sound | CC BY | https://freesound.org/people/original_sound/sounds/493544/ |
+| Wheat Field Ambience | florianreichelt | CC0 1.0 | https://freesound.org/people/florianreichelt/sounds/447810/ |
+| Deep Impact | Poligonstudio | CC0 1.0 | https://freesound.org/people/Poligonstudio/sounds/441593/ |
+| Cinematic Impact 03 | BurghRecords | CC BY | https://freesound.org/people/BurghRecords/sounds/433565/ |
+| Cinematic Impact intro 01 | BurghRecords | CC BY | https://freesound.org/people/BurghRecords/sounds/433563/ |
+| Male gasp | pfranzen | CC BY | https://freesound.org/people/pfranzen/sounds/416510/ |
+| Slide Whistle, Descending, B (H1) | InspectorJ | CC BY | https://freesound.org/people/InspectorJ/sounds/410804/ |
+| Slide Whistle, Descending, A | InspectorJ | CC BY | https://freesound.org/people/InspectorJ/sounds/402581/ |
+| Cartoon Fall | plasterbrain | CC0 1.0 | https://freesound.org/people/plasterbrain/sounds/395443/ |
+| Deep Cinematic Impact | MeijstroAudio | CC BY | https://freesound.org/people/MeijstroAudio/sounds/377303/ |
+| D2_kidslaughing | Iamgiorgio | CC0 1.0 | https://freesound.org/people/Iamgiorgio/sounds/371342/ |
+| Gasp 5 with shock | jayfrosting | CC0 1.0 | https://freesound.org/people/jayfrosting/sounds/333397/ |
+| Gasp 4 | jayfrosting | CC0 1.0 | https://freesound.org/people/jayfrosting/sounds/333396/ |
+| Hard Cinematic Hit | Vendarro | CC0 1.0 | https://freesound.org/people/Vendarro/sounds/328448/ |
+| child laughs | phantastonia | CC BY | https://freesound.org/people/phantastonia/sounds/273152/ |
+| kids laughing | xtrgamr | CC BY | https://freesound.org/people/xtrgamr/sounds/265544/ |
+| Computer Beep | phatcorns | CC0 1.0 | https://freesound.org/people/phatcorns/sounds/250104/ |
+| Reverse Sound Effect | 18hiltc | CC BY | https://freesound.org/people/18hiltc/sounds/210605/ |
+| cash drawer and receipt | kalisemorrison | CC0 1.0 | https://freesound.org/people/kalisemorrison/sounds/202531/ |
+| Human-Man-Uh_Oh | DWOBoyle | CC BY | https://freesound.org/people/DWOBoyle/sounds/144258/ |
 | THE CRASH | sandyrb | CC BY | https://freesound.org/people/sandyrb/sounds/95078/ |
 | Till With Bell | Benboncan | CC BY | https://freesound.org/people/Benboncan/sounds/91924/ |
 | Ta-Da Fanfare | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/878609/ |
