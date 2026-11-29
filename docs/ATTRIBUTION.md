@@ -4,6 +4,48 @@ Sounds marked **CC BY** require crediting the author when used in a published vi
 
 | Title | Author | License | Source |
 |---|---|---|---|
+| Cartoon Bonk Head Hit | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/882289/ |
+| Cartoon Boing | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/882272/ |
+| Purchase Ka-Ching | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/878619/ |
+| Fail Jingle Party Horn | qubodup | CC0 1.0 | https://freesound.org/people/qubodup/sounds/825292/ |
+| TOONMisc-Blue Snowball Microphone, CU_Whizz, Bonk_Nicholas Judy_TDC | designerschoice | CC BY | https://freesound.org/people/designerschoice/sounds/805104/ |
+| TOONImpt-Blue Snowball Microphone_Bonk, Metal_Nicholas Judy_TDC | designerschoice | CC BY | https://freesound.org/people/designerschoice/sounds/805083/ |
+| Cheerful and Upbeat Tune for Happy Moments | Gustavo_Alivera | CC BY | https://freesound.org/people/Gustavo_Alivera/sounds/769380/ |
+| Cinematic Sound BRAAAM Sample - @chakong.audio /// Brass - Trailer | CHAKONG | CC BY | https://freesound.org/people/CHAKONG/sounds/722633/ |
+| record_scratch | ludvique | CC0 1.0 | https://freesound.org/people/ludvique/sounds/71853/ |
+| DSGNBram_BramDistorted01_InMotionAudio_FREESampleSunday | InMotionAudio | CC0 1.0 | https://freesound.org/people/InMotionAudio/sounds/697057/ |
+| Rainy days *Final Version* (Acoustic/Piano) | Mark_Murray | CC BY | https://freesound.org/people/Mark_Murray/sounds/695951/ |
+| Coin Ca-ching! | AKkingStudio | CC0 1.0 | https://freesound.org/people/AKkingStudio/sounds/684165/ |
+| Braam | unfa | CC0 1.0 | https://freesound.org/people/unfa/sounds/647712/ |
+| laugh1 | levite_sound | CC BY | https://freesound.org/people/levite_sound/sounds/58650/ |
+| Riser | Rizzard | CC0 1.0 | https://freesound.org/people/Rizzard/sounds/561207/ |
+| Panic Background Music | Migfus20 | CC BY | https://freesound.org/people/Migfus20/sounds/560437/ |
+| All I Did Was Wait For You: The Upbeat and Positive Track for Podcast or YouTube | kjartan_abel | CC BY | https://freesound.org/people/kjartan_abel/sounds/543781/ |
+| Japan Sky: Free Instrumental Track with Haunting Piano Melody | kjartan_abel | CC BY | https://freesound.org/people/kjartan_abel/sounds/542453/ |
+| Cinematic Trailer Risers 1 | original_sound | CC BY | https://freesound.org/people/original_sound/sounds/494984/ |
+| Risers - Horror Whooshes Tension Builder 1 | original_sound | CC BY | https://freesound.org/people/original_sound/sounds/494981/ |
+| babygiggle | jamesmbock | CC0 1.0 | https://freesound.org/people/jamesmbock/sounds/458645/ |
+| Ping | LilMati | CC0 1.0 | https://freesound.org/people/LilMati/sounds/444918/ |
+| Sub bass riser | MarwanAntonios | CC BY | https://freesound.org/people/MarwanAntonios/sounds/436581/ |
+| record_scratch | simkiott | CC0 1.0 | https://freesound.org/people/simkiott/sounds/43404/ |
+| BRAAM-HIT | vykroft | CC0 1.0 | https://freesound.org/people/vykroft/sounds/431316/ |
+| WHOOSH-HIT-BRAAM 1 | vykroft | CC0 1.0 | https://freesound.org/people/vykroft/sounds/428576/ |
+| WHOOSH-HIT-BRAAM 2 | vykroft | CC0 1.0 | https://freesound.org/people/vykroft/sounds/428575/ |
+| Atmospheric Ambiance Loop | Sirkoto51 | CC BY | https://freesound.org/people/Sirkoto51/sounds/368575/ |
+| Mouse click sounds | Masgame | CC0 1.0 | https://freesound.org/people/Masgame/sounds/347544/ |
+| 215415__unfa__ping_modified | shinephoenixstormcrow | CC BY | https://freesound.org/people/shinephoenixstormcrow/sounds/337050/ |
+| typing | Alivvie | CC0 1.0 | https://freesound.org/people/Alivvie/sounds/323432/ |
+| scratch01 | junggle | CC BY | https://freesound.org/people/junggle/sounds/29940/ |
+| record_scratch_short | Halleck | CC BY | https://freesound.org/people/Halleck/sounds/29938/ |
+| Transition1 | CadereSounds | CC BY | https://freesound.org/people/CadereSounds/sounds/267125/ |
+| Percusive Noise Riser | Stereo Surgeon | CC0 1.0 | https://freesound.org/people/Stereo%20Surgeon/sounds/261415/ |
+| Girl, female, laughing, giggling | SpliceSound | CC0 1.0 | https://freesound.org/people/SpliceSound/sounds/218308/ |
+| cute giggles | martian | CC0 1.0 | https://freesound.org/people/martian/sounds/19260/ |
+| ComicEyeBlink | markboylan10 | CC BY | https://freesound.org/people/markboylan10/sounds/189586/ |
+| Picked Coin Echo | NenadSimic | CC BY | https://freesound.org/people/NenadSimic/sounds/171696/ |
+| Cue Scratch | Racche | CC BY | https://freesound.org/people/Racche/sounds/160907/ |
+| ping 2 | cameronmusic | CC BY | https://freesound.org/people/cameronmusic/sounds/138419/ |
+| keyboard-typing | Anton | CC BY | https://freesound.org/people/Anton/sounds/137/ |
 | Mechanical1 | BMacZero | CC0 1.0 | https://freesound.org/people/BMacZero/sounds/94120/ |
 | Light On - Bright & Uplifting Tropical House Beat Loop | ExvéntrY | CC BY | https://freesound.org/people/Exv%C3%A9ntrY/sounds/880969/ |
 | Summer Moments - Feel-Good Tropical House Commercial Beat Loop | ExvéntrY | CC BY | https://freesound.org/people/Exv%C3%A9ntrY/sounds/880962/ |
