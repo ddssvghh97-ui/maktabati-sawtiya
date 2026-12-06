@@ -4,6 +4,48 @@ Sounds marked **CC BY** require crediting the author when used in a published vi
 
 | Title | Author | License | Source |
 |---|---|---|---|
+| 17 Evil laugh | The Baron | CC BY | https://freesound.org/people/The%20Baron/sounds/98382/ |
+| Punch_1-2 | taylorsyoung@gmail.com | CC0 1.0 | https://freesound.org/people/taylorsyoung@gmail.com/sounds/94778/ |
+| Cartoon Falling Whistle | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/882284/ |
+| Level Up 03 | mokasza | CC BY | https://freesound.org/people/mokasza/sounds/810755/ |
+| Level Up 01 | mokasza | CC BY | https://freesound.org/people/mokasza/sounds/810753/ |
+| Monster Stomp Footsteps Sequence | Vilkas_Sound | CC BY | https://freesound.org/people/Vilkas_Sound/sounds/753178/ |
+| Inspiring Orchestral Music with Majestic and Uplifting Themes | ViraMiller | CC BY | https://freesound.org/people/ViraMiller/sounds/748406/ |
+| cartoon-sound-single-boing | sdroliasnick | CC0 1.0 | https://freesound.org/people/sdroliasnick/sounds/731262/ |
+| Retrospective terror | Victor_Natas | CC BY | https://freesound.org/people/Victor_Natas/sounds/718949/ |
+| Cinematic Battle Music (Star Wars Style) | humanoide9000 | CC BY | https://freesound.org/people/humanoide9000/sounds/685841/ |
+| Big Structure Collision Heard from Inside | Osvoldon | CC0 1.0 | https://freesound.org/people/Osvoldon/sounds/653294/ |
+| Phone Ping | TimmyManfg | CC0 1.0 | https://freesound.org/people/TimmyManfg/sounds/638851/ |
+| swosh-08.flac - "stick cutting air" | qubodup | CC0 1.0 | https://freesound.org/people/qubodup/sounds/59995/ |
+| Boing 1 | magnuswaker | CC0 1.0 | https://freesound.org/people/magnuswaker/sounds/540788/ |
+| boing | suzenako | CC0 1.0 | https://freesound.org/people/suzenako/sounds/537060/ |
+| Face Punch, Body Impact, 4x | Kinoton | CC0 1.0 | https://freesound.org/people/Kinoton/sounds/503277/ |
+| horror ambience 2019 01 190624_0042 | klankbeeld | CC BY | https://freesound.org/people/klankbeeld/sounds/475738/ |
+| Cheap Electric Typewriter Chatter + Quiet Bell | lonemonk | CC BY | https://freesound.org/people/lonemonk/sounds/47045/ |
+| Fast whoosh | alanmcki | CC BY | https://freesound.org/people/alanmcki/sounds/461017/ |
+| singing birds in the forest | florianreichelt | CC0 1.0 | https://freesound.org/people/florianreichelt/sounds/440604/ |
+| Jew's Harp, Single, A (H6 XY) | InspectorJ | CC BY | https://freesound.org/people/InspectorJ/sounds/411492/ |
+| Cinematic Low Pitch Impact | Jofae | CC0 1.0 | https://freesound.org/people/Jofae/sounds/408141/ |
+| Typewriter ding_near_mono | _stubb | CC0 1.0 | https://freesound.org/people/_stubb/sounds/406243/ |
+| Swing Woosh | Jofae | CC0 1.0 | https://freesound.org/people/Jofae/sounds/389590/ |
+| Triangle_Open_02 | cabled_mess | CC0 1.0 | https://freesound.org/people/cabled_mess/sounds/349503/ |
+| SFX Magic | renatalmar | CC0 1.0 | https://freesound.org/people/renatalmar/sounds/264981/ |
+| Beep Ping | qubodup | CC0 1.0 | https://freesound.org/people/qubodup/sounds/238995/ |
+| Sci-Fi Ambient Sounds | Cracken56 | CC0 1.0 | https://freesound.org/people/Cracken56/sounds/233568/ |
+| Evil Laugh | ZyryTSounds | CC BY | https://freesound.org/people/ZyryTSounds/sounds/219110/ |
+| rbh rope swishes 01 | RHumphries | CC BY | https://freesound.org/people/RHumphries/sounds/1938/ |
+| Longest Sound Typewriter | fellwell5 | CC0 1.0 | https://freesound.org/people/fellwell5/sounds/170548/ |
+| Evil Laugh | timtube | CC0 1.0 | https://freesound.org/people/timtube/sounds/169826/ |
+| Horror Sliding Transition | qubodup | CC0 1.0 | https://freesound.org/people/qubodup/sounds/169727/ |
+| Disco Clap | NenadSimic | CC0 1.0 | https://freesound.org/people/NenadSimic/sounds/169085/ |
+| ding_01 | joedeshon | CC BY | https://freesound.org/people/joedeshon/sounds/145805/ |
+| ping 1 | cameronmusic | CC BY | https://freesound.org/people/cameronmusic/sounds/138420/ |
+| Typewriter | pakasit21 | CC0 1.0 | https://freesound.org/people/pakasit21/sounds/138049/ |
+| horror laugh original - 132802__nanakisan__evil-laugh-08 | klankbeeld | CC BY | https://freesound.org/people/klankbeeld/sounds/133674/ |
+| fast simple chop 1 | dave.des | CC0 1.0 | https://freesound.org/people/dave.des/sounds/127196/ |
+| Whoosh_Swish_03 | www.bonson.ca | CC BY | https://freesound.org/people/www.bonson.ca/sounds/12658/ |
+| revealed | rmukx | CC0 1.0 | https://freesound.org/people/rmukx/sounds/119457/ |
+| whoosh+boom | Capashen | CC0 1.0 | https://freesound.org/people/Capashen/sounds/118934/ |
 | Cartoon Bonk Head Hit | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/882289/ |
 | Cartoon Boing | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/882272/ |
 | Purchase Ka-Ching | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/878619/ |
