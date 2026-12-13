@@ -4,6 +4,48 @@ Sounds marked **CC BY** require crediting the author when used in a published vi
 
 | Title | Author | License | Source |
 |---|---|---|---|
+| Task Complete Pop | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/878606/ |
+| UI Hover Micro Swish | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/878248/ |
+| UI Click Wooden | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/878238/ |
+| 26.07.26- Underwater Bubble | Valerie-Vivegnis | CC0 1.0 | https://freesound.org/people/Valerie-Vivegnis/sounds/865358/ |
+| ui-popup-sfx | JeffPearson | CC0 1.0 | https://freesound.org/people/JeffPearson/sounds/849841/ |
+| Woman Gasping | Soundjougi | CC0 1.0 | https://freesound.org/people/Soundjougi/sounds/826714/ |
+| Springy UI | akelley6 | CC BY | https://freesound.org/people/akelley6/sounds/825575/ |
+| CRWDReac_Crowd Gasping In Surprise, Voiced 02_ShaneVincent_GSC24_SpacedOmni-MK01 | ShangusBurger | CC0 1.0 | https://freesound.org/people/ShangusBurger/sounds/764320/ |
+| Inspiring Uplifting Piano Vibe | DenisPavlovMusic | CC BY | https://freesound.org/people/DenisPavlovMusic/sounds/757531/ |
+| cartoon-sound-triple | sdroliasnick | CC0 1.0 | https://freesound.org/people/sdroliasnick/sounds/731263/ |
+| whip03 | snowflakes | CC0 1.0 | https://freesound.org/people/snowflakes/sounds/72191/ |
+| Inspiring and Uplifting Acoustics | Muyo5438 | CC BY | https://freesound.org/people/Muyo5438/sounds/713154/ |
+| Guitar for indie game, Lain inspired | Destructo20 | CC0 1.0 | https://freesound.org/people/Destructo20/sounds/682814/ |
+| child_laugh | reinsamba | CC BY | https://freesound.org/people/reinsamba/sounds/63811/ |
+| horror ambience 2019 03 190624_0042 | klankbeeld | CC BY | https://freesound.org/people/klankbeeld/sounds/607420/ |
+| Cartoon Poing | D4XX | CC0 1.0 | https://freesound.org/people/D4XX/sounds/576056/ |
+| Computer keyboard - Pressing fast and hard | khenshom | CC0 1.0 | https://freesound.org/people/khenshom/sounds/565205/ |
+| Calming Background Music Orchestra Loop | Migfus20 | CC BY | https://freesound.org/people/Migfus20/sounds/560440/ |
+| keyboard fast typing accents | Sorinious_Genious | CC0 1.0 | https://freesound.org/people/Sorinious_Genious/sounds/559893/ |
+| GaspM | egomassive | CC0 1.0 | https://freesound.org/people/egomassive/sounds/536757/ |
+| Vox Boing 1 | se2001 | CC0 1.0 | https://freesound.org/people/se2001/sounds/462675/ |
+| Vox Boing 2 | se2001 | CC0 1.0 | https://freesound.org/people/se2001/sounds/462674/ |
+| Cartoon Scary Hit | tyops | CC BY | https://freesound.org/people/tyops/sounds/448204/ |
+| white noise | florianreichelt | CC0 1.0 | https://freesound.org/people/florianreichelt/sounds/447465/ |
+| witchtoycackle | NoiseCollector | CC BY | https://freesound.org/people/NoiseCollector/sounds/41617/ |
+| long wispy woosh2 | newagesoup | CC BY | https://freesound.org/people/newagesoup/sounds/377829/ |
+| Couch Hit | MegaBlasterRecordings | CC BY | https://freesound.org/people/MegaBlasterRecordings/sounds/368640/ |
+| typing on laptop | EmmaB19 | CC BY | https://freesound.org/people/EmmaB19/sounds/367177/ |
+| Laughter | Topschool | CC0 1.0 | https://freesound.org/people/Topschool/sounds/360466/ |
+| PUNCH-BOXING-05-REVERB | newagesoup | CC0 1.0 | https://freesound.org/people/newagesoup/sounds/348246/ |
+| bamf | themfish | CC BY | https://freesound.org/people/themfish/sounds/34200/ |
+| TITLEFLIGHT-DARK | newagesoup | CC0 1.0 | https://freesound.org/people/newagesoup/sounds/341281/ |
+| massive metal hit | tim.kahn | CC BY | https://freesound.org/people/tim.kahn/sounds/338969/ |
+| UI Series: Another basic click | brandondelehoy | CC0 1.0 | https://freesound.org/people/brandondelehoy/sounds/333429/ |
+| Epic whoosh | EcoDTR | CC0 1.0 | https://freesound.org/people/EcoDTR/sounds/27281/ |
+| Piano Impact FX | Xinematix | CC BY | https://freesound.org/people/Xinematix/sounds/262439/ |
+| woosh | freakinbehemoth | CC0 1.0 | https://freesound.org/people/freakinbehemoth/sounds/243400/ |
+| GuyShock03 | Otakua | CC BY | https://freesound.org/people/Otakua/sounds/219901/ |
+| GuyShock07 | Otakua | CC BY | https://freesound.org/people/Otakua/sounds/219895/ |
+| Whosh - Reversed/Reverbed breath | PrdiChlp | CC0 1.0 | https://freesound.org/people/PrdiChlp/sounds/181889/ |
+| Fast Short Typing | CapsLok | CC0 1.0 | https://freesound.org/people/CapsLok/sounds/181264/ |
+| human_baby_toddler_male_15_months_laugh | soundscalpel.com | CC BY | https://freesound.org/people/soundscalpel.com/sounds/110392/ |
 | 17 Evil laugh | The Baron | CC BY | https://freesound.org/people/The%20Baron/sounds/98382/ |
 | Punch_1-2 | taylorsyoung@gmail.com | CC0 1.0 | https://freesound.org/people/taylorsyoung@gmail.com/sounds/94778/ |
 | Cartoon Falling Whistle | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/882284/ |
