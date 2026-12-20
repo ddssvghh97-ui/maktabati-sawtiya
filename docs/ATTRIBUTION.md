@@ -4,6 +4,48 @@ Sounds marked **CC BY** require crediting the author when used in a published vi
 
 | Title | Author | License | Source |
 |---|---|---|---|
+| CRWDLaff-Samsung Galaxy Smartphone_Crowd, Laugh Track, Sitcom_Nicholas Judy_TDC | designerschoice | CC BY | https://freesound.org/people/designerschoice/sounds/805442/ |
+| WTHR-MIX_RAIN-Underneath Roof Of Hawaii Capitol With Moderate Rain And Heavy Wat | YouMightLikeThis | CC0 1.0 | https://freesound.org/people/YouMightLikeThis/sounds/788147/ |
+| Throat Vocal Groan | qubodup | CC BY | https://freesound.org/people/qubodup/sounds/773750/ |
+| CRWDReac_Crowd Gasping In Surprise, Voiced 02_ShaneVincent_GSC24_FUMA-AmbeoVR | ShangusBurger | CC0 1.0 | https://freesound.org/people/ShangusBurger/sounds/764102/ |
+| CRWDReac_Crowd Gasping In Surprise, Voiced 02_ShaneVincent_GSC24_BIN-AmbeoVR | ShangusBurger | CC0 1.0 | https://freesound.org/people/ShangusBurger/sounds/763993/ |
+| CRWDReac_Crowd Gasping In Surprise, Voiced 02_ShaneVincent_GSC24_XY-AKG214-96k | ShangusBurger | CC0 1.0 | https://freesound.org/people/ShangusBurger/sounds/763876/ |
+| Female Gasp | kanyonwyvern | CC0 1.0 | https://freesound.org/people/kanyonwyvern/sounds/740310/ |
+| Hollering and Clapping Intro | lonemonk | CC BY | https://freesound.org/people/lonemonk/sounds/72846/ |
+| Keyboard typing sounds: modded Omnikey 101 | zrrion | CC0 1.0 | https://freesound.org/people/zrrion/sounds/685984/ |
+| LS_34819_FR_VentilationSystem | kevp888 | CC BY | https://freesound.org/people/kevp888/sounds/661007/ |
+| Crowd small Laugh! | mrrap4food | CC0 1.0 | https://freesound.org/people/mrrap4food/sounds/618972/ |
+| A Track Called Birthday: Perfect for Intros | kjartan_abel | CC BY | https://freesound.org/people/kjartan_abel/sounds/608397/ |
+| Laugh 8 | J.Zazvurek | CC BY | https://freesound.org/people/J.Zazvurek/sounds/60807/ |
+| reinsamba_Nightingale_song_coockoo-dobleshot-rwrk | suonho | CC BY | https://freesound.org/people/suonho/sounds/59332/ |
+| Cinematic Boom | Rizzard | CC0 1.0 | https://freesound.org/people/Rizzard/sounds/559529/ |
+| Cash Register | Plonkapple | CC0 1.0 | https://freesound.org/people/Plonkapple/sounds/550451/ |
+| Smooth 68.5 CM | Drumartist | CC0 1.0 | https://freesound.org/people/Drumartist/sounds/512671/ |
+| Bass Impact - Ki_01 | Kievinay | CC0 1.0 | https://freesound.org/people/Kievinay/sounds/512389/ |
+| VS_Short Whoosh 8 | Vilkas_Sound | CC BY | https://freesound.org/people/Vilkas_Sound/sounds/460473/ |
+| VS_Short Whoosh 4 | Vilkas_Sound | CC BY | https://freesound.org/people/Vilkas_Sound/sounds/460469/ |
+| Sonido_Sorpresa_01 | hachiman935 | CC BY | https://freesound.org/people/hachiman935/sounds/443623/ |
+| Big impact | AudioPapkin | CC0 1.0 | https://freesound.org/people/AudioPapkin/sounds/430977/ |
+| Woosh_Low_Long01 | moogy73 | CC0 1.0 | https://freesound.org/people/moogy73/sounds/425702/ |
+| Woosh_High_02 | moogy73 | CC0 1.0 | https://freesound.org/people/moogy73/sounds/425695/ |
+| Mechanical Keyboard | D.S.G. | CC0 1.0 | https://freesound.org/people/D.S.G./sounds/423648/ |
+| Street Market in Sri Lanka | florianreichelt | CC0 1.0 | https://freesound.org/people/florianreichelt/sounds/423449/ |
+| sweetchon_iLLCommunications_suonho | suonho | CC BY | https://freesound.org/people/suonho/sounds/4012/ |
+| hijacked_iLLCommunications_suonho | suonho | CC BY | https://freesound.org/people/suonho/sounds/4008/ |
+| hibusyputing_iLLCommunications_suonho | suonho | CC BY | https://freesound.org/people/suonho/sounds/4007/ |
+| Keyboard Typing | fennelliott | CC0 1.0 | https://freesound.org/people/fennelliott/sounds/379418/ |
+| 15. Coins | 13GPanska_Jirova_Tereza | CC0 1.0 | https://freesound.org/people/13GPanska_Jirova_Tereza/sounds/378270/ |
+| Window hit without breaking | Soundkrampf | CC0 1.0 | https://freesound.org/people/Soundkrampf/sounds/376607/ |
+| Game Knocked Out | Jofae | CC0 1.0 | https://freesound.org/people/Jofae/sounds/370791/ |
+| Big Boomy Impact | MegaBlasterRecordings | CC BY | https://freesound.org/people/MegaBlasterRecordings/sounds/368642/ |
+| MECH-KEYBOARD-01 | newagesoup | CC0 1.0 | https://freesound.org/people/newagesoup/sounds/348239/ |
+| cashier_02 | rnl | CC0 1.0 | https://freesound.org/people/rnl/sounds/335093/ |
+| Punching a Door | Kodack | CC0 1.0 | https://freesound.org/people/Kodack/sounds/256857/ |
+| Dry Transition | Electroviolence | CC0 1.0 | https://freesound.org/people/Electroviolence/sounds/234535/ |
+| Wet Transition | Electroviolence | CC0 1.0 | https://freesound.org/people/Electroviolence/sounds/234533/ |
+| cash-register-with-funny-waiter | ToniTobe | CC0 1.0 | https://freesound.org/people/ToniTobe/sounds/233286/ |
+| Cash Register Print'n'Rip A1 | unfa | CC0 1.0 | https://freesound.org/people/unfa/sounds/163592/ |
+| Cash Register Print'n'Rip A2 | unfa | CC0 1.0 | https://freesound.org/people/unfa/sounds/163591/ |
 | Task Complete Pop | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/878606/ |
 | UI Hover Micro Swish | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/878248/ |
 | UI Click Wooden | Qvantor | CC0 1.0 | https://freesound.org/people/Qvantor/sounds/878238/ |
