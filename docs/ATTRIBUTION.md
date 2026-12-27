@@ -4,6 +4,48 @@ Sounds marked **CC BY** require crediting the author when used in a published vi
 
 | Title | Author | License | Source |
 |---|---|---|---|
+| Children Laugh in Classroom | CHallSmith | CC0 1.0 | https://freesound.org/people/CHallSmith/sounds/870614/ |
+| user interface_cash register | dimapain | CC0 1.0 | https://freesound.org/people/dimapain/sounds/858840/ |
+| Register Close | casperhazebeats | CC0 1.0 | https://freesound.org/people/casperhazebeats/sounds/828157/ |
+| Register Close Rattle | casperhazebeats | CC0 1.0 | https://freesound.org/people/casperhazebeats/sounds/828156/ |
+| Belt Click Clap | casperhazebeats | CC0 1.0 | https://freesound.org/people/casperhazebeats/sounds/827583/ |
+| Pop Gun | qubodup | CC0 1.0 | https://freesound.org/people/qubodup/sounds/814305/ |
+| laughing | Sarahussain374 | CC0 1.0 | https://freesound.org/people/Sarahussain374/sounds/804591/ |
+| slide_whistle_up_down_01 | joedeshon | CC BY | https://freesound.org/people/joedeshon/sounds/79683/ |
+| Kids laughing | Sadiquecat | CC0 1.0 | https://freesound.org/people/Sadiquecat/sounds/794349/ |
+| CRWDReac_Crowd Gasping In Surprise, Voiced 02_ShaneVincent_GSC24_MSDEC-MKH435-Sp | ShangusBurger | CC0 1.0 | https://freesound.org/people/ShangusBurger/sounds/764211/ |
+| CRWDReac_Crowd Gasping In Surprise, Voiced 01_ShaneVincent_GSC24_XY-AKG214-96k | ShangusBurger | CC0 1.0 | https://freesound.org/people/ShangusBurger/sounds/763875/ |
+| people Inner City Park 236 PM 161001_1001 | klankbeeld | CC BY | https://freesound.org/people/klankbeeld/sounds/760132/ |
+| delaware_lewes_wawaloop_mono | NoiseCollector | CC BY | https://freesound.org/people/NoiseCollector/sounds/76010/ |
+| One hit (sonar inspired) | xkeril | CC0 1.0 | https://freesound.org/people/xkeril/sounds/736851/ |
+| Stab reverb hit (minimal) | xkeril | CC0 1.0 | https://freesound.org/people/xkeril/sounds/736850/ |
+| IN-BREATHS | stevielematt | CC0 1.0 | https://freesound.org/people/stevielematt/sounds/707832/ |
+| horror ambience 2019 05 190624_0042 | klankbeeld | CC BY | https://freesound.org/people/klankbeeld/sounds/622190/ |
+| horror ambience 2019 02 190624_0042 | klankbeeld | CC BY | https://freesound.org/people/klankbeeld/sounds/607113/ |
+| slide whistle | jcookvoice | CC0 1.0 | https://freesound.org/people/jcookvoice/sounds/586529/ |
+| Metal thunder impact_2(5lrs,mltprcssg) | newlocknew | CC BY | https://freesound.org/people/newlocknew/sounds/564880/ |
+| Soft Cinematic Impact | Rizzard | CC0 1.0 | https://freesound.org/people/Rizzard/sounds/560156/ |
+| Mysterious Things (Indefinite table remix) | kjartan_abel | CC BY | https://freesound.org/people/kjartan_abel/sounds/553450/ |
+| Smooth 68.3 CM | Drumartist | CC0 1.0 | https://freesound.org/people/Drumartist/sounds/512668/ |
+| 8bit Fall | plasterbrain | CC0 1.0 | https://freesound.org/people/plasterbrain/sounds/464907/ |
+| Sonido_Sorpresa_02 | hachiman935 | CC BY | https://freesound.org/people/hachiman935/sounds/443622/ |
+| Inhale | green3y3guy | CC0 1.0 | https://freesound.org/people/green3y3guy/sounds/420855/ |
+| MECH-KEYBOARD-02 | newagesoup | CC0 1.0 | https://freesound.org/people/newagesoup/sounds/348238/ |
+| Macbook Keyboard Sound | VSokorelos | CC0 1.0 | https://freesound.org/people/VSokorelos/sounds/344220/ |
+| cashier | rnl | CC0 1.0 | https://freesound.org/people/rnl/sounds/335088/ |
+| ZwergNase Kids 2 | ficheland | CC0 1.0 | https://freesound.org/people/ficheland/sounds/266900/ |
+| Title Hits Layered | Paul368 | CC0 1.0 | https://freesound.org/people/Paul368/sounds/264066/ |
+| crash1 | soneproject | CC0 1.0 | https://freesound.org/people/soneproject/sounds/259883/ |
+| crash2 | soneproject | CC0 1.0 | https://freesound.org/people/soneproject/sounds/259882/ |
+| crash3 | soneproject | CC0 1.0 | https://freesound.org/people/soneproject/sounds/259881/ |
+| Keybord | Ninafoletti | CC BY | https://freesound.org/people/Ninafoletti/sounds/256290/ |
+| Reversed speech 1 | hanifgunawan13 | CC0 1.0 | https://freesound.org/people/hanifgunawan13/sounds/255578/ |
+| Riser 03 | Eelke | CC BY | https://freesound.org/people/Eelke/sounds/213832/ |
+| Riser 23 | Eelke | CC BY | https://freesound.org/people/Eelke/sounds/213830/ |
+| Riser 10 | Eelke | CC BY | https://freesound.org/people/Eelke/sounds/213810/ |
+| Clang 4 | editor_adp | CC0 1.0 | https://freesound.org/people/editor_adp/sounds/198113/ |
+| bird 3 f | esperar | CC0 1.0 | https://freesound.org/people/esperar/sounds/170819/ |
+| Typing_1 | deleted_user_2104797 | CC0 1.0 | https://freesound.org/people/deleted_user_2104797/sounds/164658/ |
 | CRWDLaff-Samsung Galaxy Smartphone_Crowd, Laugh Track, Sitcom_Nicholas Judy_TDC | designerschoice | CC BY | https://freesound.org/people/designerschoice/sounds/805442/ |
 | WTHR-MIX_RAIN-Underneath Roof Of Hawaii Capitol With Moderate Rain And Heavy Wat | YouMightLikeThis | CC0 1.0 | https://freesound.org/people/YouMightLikeThis/sounds/788147/ |
 | Throat Vocal Groan | qubodup | CC BY | https://freesound.org/people/qubodup/sounds/773750/ |
